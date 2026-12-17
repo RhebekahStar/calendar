@@ -1,0 +1,11 @@
+/* The porch's own tones, taken by scripts/follow-porch.py from
+   https://raw.githubusercontent.com/RhebekahStar/rhebekahstar.github.io/main/src/data/site.ts
+   Do not edit by hand: run the script again. */
+:root {
+  --tone-primary: #1f2a55;
+  --tone-deep: #04050b;
+  --tone-mid: #3b4a7a;
+  --tone-tint: #f4eee3;
+  --tone-on-dark: #f4b96e;
+  --tone-on-dark-soft: #f9dcae;
+}
